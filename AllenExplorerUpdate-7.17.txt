@@ -1,0 +1,14 @@
+[zh]
+Allen Explorer v7.17 更新日志
+---------------------------------------------
+缺陷修复，性能和稳定性优化
+
+[tw]
+Allen Explorer v7.17 更新日誌
+---------------------------------------------
+缺陷修復，效能與穩定性優化
+
+[en]
+Allen Explorer v7.17 Update Log
+---------------------------------------------
+Bug fixes, performance and stability optimization
